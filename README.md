@@ -11,6 +11,14 @@ A responsive personal finance dashboard built with React, Vite, Recharts and Luc
 - Data-grounded spending insights
 - Currency selector and responsive layout
 
+## Screenshots
+
+### Dashboard overview
+![SpendSense dashboard overview](docs/screenshots/overview.png)
+
+### Budget tracking
+![SpendSense budget tracking](docs/screenshots/budgets.png)
+
 ## Run locally
 ```bash
 npm install
