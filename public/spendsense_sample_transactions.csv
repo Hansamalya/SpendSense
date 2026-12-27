@@ -1,0 +1,301 @@
+transaction_id,date,description,amount,transaction_type,category,payment_method
+TXN10001,2023-04-13,Amazon Retail 92,1516.71,Debit,Shopping,Credit Card
+TXN10002,2023-03-16,Cinema 62,1522.73,Debit,Movies,Credit Card
+TXN10003,2023-01-02,Apple Music 42,51.91,Debit,Music,UPI
+TXN10004,2023-02-27,Spotify 69,30743.24,Debit,Music,Credit Card
+TXN10005,2023-01-15,Mall 12,987.03,Debit,Shopping,Net Banking
+TXN10006,2023-02-20,Supermarket 69,209.38,Debit,Groceries,UPI
+TXN10007,2023-01-14,Direct Deposit Salary 11,31979.16,Credit,Salary,UPI
+TXN10008,2023-03-25,Mall 44,1544.49,Debit,Shopping,Debit Card
+TXN10009,2023-03-22,BestBuy 63,1900.64,Debit,Electronics & Software,Credit Card
+TXN10010,2023-04-16,BestBuy 43,2425.48,Debit,Electronics & Software,Net Banking
+TXN10011,2023-01-14,Hulu 49,1447.59,Debit,Television,Credit Card
+TXN10012,2023-03-23,Mall 50,924.05,Debit,Shopping,Net Banking
+TXN10013,2023-06-06,H&M 10,88.31,Debit,Shopping,Net Banking
+TXN10014,2023-05-16,Cinema 14,1792.79,Debit,Movies,UPI
+TXN10015,2023-02-10,Walmart 32,1151.15,Debit,Groceries,Net Banking
+TXN10016,2023-03-03,Concert Ticket 74,1612.02,Debit,Entertainment,Debit Card
+TXN10017,2023-04-11,Zara 23,1913.92,Debit,Shopping,Debit Card
+TXN10018,2023-04-13,Pharmacy 72,321.68,Debit,Medical,Debit Card
+TXN10019,2023-04-06,Supermarket 32,1430.03,Debit,Groceries,Credit Card
+TXN10020,2023-05-23,Cinema 95,2359.99,Debit,Movies,Debit Card
+TXN10021,2023-01-28,Geico 37,774.3,Debit,Auto Insurance,Credit Card
+TXN10022,2023-01-28,Spotify 98,2236.77,Debit,Music,Net Banking
+TXN10023,2023-05-09,Spa 71,67.03,Debit,Personal Care,UPI
+TXN10024,2023-06-14,Bar 41,877.16,Debit,Alcohol & Bars,Debit Card
+TXN10025,2023-04-06,City Clinic 21,208.99,Debit,Medical,Net Banking
+TXN10026,2023-02-08,Geico 11,412.81,Debit,Auto Insurance,Debit Card
+TXN10027,2023-05-10,Theme Park 62,1604.16,Debit,Entertainment,Credit Card
+TXN10028,2023-06-21,Pizza 26,1696.73,Debit,Food & Dining,Net Banking
+TXN10029,2023-02-07,Concert Ticket 25,1602.15,Debit,Entertainment,Debit Card
+TXN10030,2023-04-07,Pharmacy 29,506.97,Debit,Medical,Debit Card
+TXN10031,2023-06-13,Stock Broker 29,14511.84,Credit,Investment,Debit Card
+TXN10032,2023-04-06,Supermarket 91,1742.8,Debit,Groceries,Debit Card
+TXN10033,2023-04-14,Brewery 40,1851.28,Debit,Alcohol & Bars,Debit Card
+TXN10034,2023-02-11,Starbucks 69,478.64,Debit,Coffee Shops,Net Banking
+TXN10035,2023-04-23,Geico 41,2415.28,Debit,Auto Insurance,UPI
+TXN10036,2023-01-09,Dental Care 33,1828.59,Debit,Medical,Net Banking
+TXN10037,2023-02-23,Wine Shop 47,256.14,Debit,Alcohol & Bars,Net Banking
+TXN10038,2023-04-14,Starbucks 27,2353.33,Debit,Coffee Shops,UPI
+TXN10039,2023-05-08,Petco 42,1745.14,Debit,Pets,UPI
+TXN10040,2023-03-09,Wine Shop 17,488.12,Debit,Alcohol & Bars,Net Banking
+TXN10041,2023-05-15,Blue Bottle 95,1442.36,Debit,Coffee Shops,Debit Card
+TXN10042,2023-04-29,Dog Food 17,2448.29,Debit,Pets,Credit Card
+TXN10043,2023-01-27,State Farm 78,1630.5,Debit,Auto Insurance,Net Banking
+TXN10044,2023-03-02,Hulu 26,109.57,Debit,Television,Net Banking
+TXN10045,2023-06-21,Petco 33,956.89,Debit,Pets,UPI
+TXN10046,2023-04-03,Electric Bill 72,1452.12,Debit,Utilities,Net Banking
+TXN10047,2023-06-09,Pub 63,465.26,Debit,Alcohol & Bars,Credit Card
+TXN10048,2023-02-27,Blue Bottle 32,288.08,Debit,Coffee Shops,Credit Card
+TXN10049,2023-05-07,Apartment Rent 52,1864.88,Debit,Mortgage & Rent,UPI
+TXN10050,2023-06-25,Whole Foods 34,2032.93,Debit,Groceries,Credit Card
+TXN10051,2023-06-01,Barber Shop 74,62.7,Debit,Personal Care,Net Banking
+TXN10052,2023-01-08,Dog Food 75,2230.51,Debit,Pets,Debit Card
+TXN10053,2023-02-01,Stock Broker 31,9846.36,Credit,Investment,Credit Card
+TXN10054,2023-02-27,Water Department 69,2065.37,Debit,Utilities,Debit Card
+TXN10055,2023-04-11,Wine Shop 77,715.28,Debit,Alcohol & Bars,UPI
+TXN10056,2023-01-06,Spa 49,1057.82,Debit,Personal Care,Debit Card
+TXN10057,2023-02-21,Cable Bill 26,1314.94,Debit,Television,Debit Card
+TXN10058,2023-04-30,Stock Broker 71,9340.46,Credit,Investment,Credit Card
+TXN10059,2023-01-23,City Clinic 43,192.57,Debit,Medical,UPI
+TXN10060,2023-04-06,Hulu 70,2339.8,Debit,Television,Net Banking
+TXN10061,2023-03-10,Starbucks 66,922.13,Debit,Coffee Shops,Credit Card
+TXN10062,2023-01-29,Vet Clinic 71,280.68,Debit,Pets,Credit Card
+TXN10063,2023-05-24,Cable Bill 32,898.45,Debit,Television,Credit Card
+TXN10064,2023-01-10,Theme Park 28,689.19,Debit,Entertainment,Credit Card
+TXN10065,2023-04-06,Wine Shop 89,1725.71,Debit,Alcohol & Bars,Net Banking
+TXN10066,2023-01-02,Water Department 42,1609.19,Debit,Utilities,Debit Card
+TXN10067,2023-06-10,Mutual Fund Transfer 74,16592.15,Credit,Investment,Debit Card
+TXN10068,2023-06-10,Home Depot 55,529.69,Debit,Home & Garden,Net Banking
+TXN10069,2023-05-10,Stock Broker 17,12746.82,Credit,Investment,UPI
+TXN10070,2023-04-03,Apartment Rent 77,39434.05,Debit,Mortgage & Rent,Debit Card
+TXN10071,2023-02-27,Monthly Payroll 45,49026.0,Credit,Salary,Net Banking
+TXN10072,2023-01-21,Software Subscription 58,1889.01,Debit,Electronics & Software,Debit Card
+TXN10073,2023-04-09,HBO Max 46,662.54,Debit,Television,Credit Card
+TXN10074,2023-01-12,Gas Utility 39,1862.78,Debit,Utilities,UPI
+TXN10075,2023-01-17,Water Department 68,2074.82,Debit,Utilities,UPI
+TXN10076,2023-01-19,Gas Utility 18,2398.43,Debit,Utilities,Net Banking
+TXN10077,2023-01-28,Vet Clinic 25,1232.18,Debit,Pets,Debit Card
+TXN10078,2023-04-27,Concert Ticket 62,855.23,Debit,Entertainment,UPI
+TXN10079,2023-05-31,Cable Bill 48,273.45,Debit,Television,Credit Card
+TXN10080,2023-05-22,Concert Ticket 85,1387.49,Debit,Entertainment,Credit Card
+TXN10081,2023-01-09,Mortgage Payment 55,2173.83,Debit,Mortgage & Rent,Debit Card
+TXN10082,2023-05-21,IKEA 14,2063.56,Debit,Home & Garden,Credit Card
+TXN10083,2023-01-29,Bowling 95,1474.2,Debit,Entertainment,UPI
+TXN10084,2023-05-25,Target 40,1895.78,Debit,Groceries,Net Banking
+TXN10085,2023-01-19,Apple Music 48,1089.34,Debit,Music,Debit Card
+TXN10086,2023-05-06,Cafe 29,1042.75,Debit,Coffee Shops,Credit Card
+TXN10087,2023-03-02,City Clinic 72,1718.55,Debit,Medical,UPI
+TXN10088,2023-04-23,Wine Shop 41,2409.9,Debit,Alcohol & Bars,UPI
+TXN10089,2023-06-22,Amazon Retail 45,1342.87,Debit,Shopping,Net Banking
+TXN10090,2023-05-27,Monthly Payroll 24,16635.08,Credit,Salary,Credit Card
+TXN10091,2023-06-08,Wine Shop 66,1481.57,Debit,Alcohol & Bars,Debit Card
+TXN10092,2023-01-12,Mortgage Payment 37,2231.15,Debit,Mortgage & Rent,Net Banking
+TXN10093,2023-04-27,IKEA 59,1634.78,Debit,Home & Garden,Net Banking
+TXN10094,2023-01-28,Theme Park 26,2466.22,Debit,Entertainment,Debit Card
+TXN10095,2023-06-10,Salon 15,448.41,Debit,Personal Care,Debit Card
+TXN10096,2023-03-23,Stock Broker 75,14788.67,Credit,Investment,UPI
+TXN10097,2023-01-10,Monthly Payroll 42,43611.15,Credit,Salary,Debit Card
+TXN10098,2023-04-28,Bar 35,2463.95,Debit,Alcohol & Bars,UPI
+TXN10099,2023-03-04,Gas Utility 10,1198.3,Debit,Utilities,Debit Card
+TXN10100,2023-05-29,Hulu 14,1744.7,Debit,Television,Debit Card
+TXN10101,2023-04-12,Starbucks 83,1934.02,Debit,Coffee Shops,Credit Card
+TXN10102,2023-03-24,Electric Bill 54,552.36,Debit,Utilities,Debit Card
+TXN10103,2023-01-04,Wine Shop 81,1564.41,Debit,Alcohol & Bars,Debit Card
+TXN10104,2023-02-08,Progressive 74,2086.86,Debit,Auto Insurance,Net Banking
+TXN10105,2023-02-23,Spotify 56,2197.8,Debit,Music,UPI
+TXN10106,2023-05-31,Amazon Retail 47,1616.44,Debit,Shopping,Debit Card
+TXN10107,2023-02-07,Direct Deposit Salary 60,46294.24,Credit,Salary,Debit Card
+TXN10108,2023-02-21,McDonalds 60,2280.65,Debit,Food & Dining,Debit Card
+TXN10109,2023-03-22,Bowling 26,1175.4,Debit,Entertainment,Credit Card
+TXN10110,2023-03-25,Bowling 52,1256.91,Debit,Entertainment,Credit Card
+TXN10111,2023-04-25,Amazon Retail 25,363.71,Debit,Shopping,Debit Card
+TXN10112,2023-01-08,Amazon Web Services 76,896.88,Debit,Electronics & Software,Net Banking
+TXN10113,2023-06-04,Monthly Payroll 30,47135.48,Credit,Salary,Debit Card
+TXN10114,2023-01-05,Monthly Payroll 30,24501.32,Credit,Salary,Credit Card
+TXN10115,2023-03-11,Brewery 58,922.18,Debit,Alcohol & Bars,Credit Card
+TXN10116,2023-03-19,Spa 95,276.11,Debit,Personal Care,UPI
+TXN10117,2023-02-25,Netflix 10,199.64,Debit,Movies,Net Banking
+TXN10118,2023-01-08,Gas Utility 65,2466.33,Debit,Utilities,Debit Card
+TXN10119,2023-01-14,Vet Clinic 65,1881.3,Debit,Pets,Debit Card
+TXN10120,2023-04-25,Whole Foods 27,2118.88,Debit,Groceries,Debit Card
+TXN10121,2023-02-07,Blue Bottle 37,306.93,Debit,Coffee Shops,UPI
+TXN10122,2023-02-08,Electric Bill 22,852.37,Debit,Utilities,UPI
+TXN10123,2023-01-25,BestBuy 95,1639.62,Debit,Electronics & Software,Debit Card
+TXN10124,2023-02-03,Amazon Retail 50,1107.57,Debit,Shopping,Credit Card
+TXN10125,2023-04-11,Pizza 68,1538.51,Debit,Food & Dining,Net Banking
+TXN10126,2023-04-19,McDonalds 79,631.21,Debit,Food & Dining,UPI
+TXN10127,2023-03-11,Cable Bill 33,507.09,Debit,Television,Credit Card
+TXN10128,2023-02-24,Pharmacy 33,1335.05,Debit,Medical,Net Banking
+TXN10129,2023-01-06,State Farm 60,2297.62,Debit,Auto Insurance,Credit Card
+TXN10130,2023-03-03,State Farm 53,1450.45,Debit,Auto Insurance,UPI
+TXN10131,2023-05-13,Diner 29,1791.83,Debit,Food & Dining,UPI
+TXN10132,2023-04-23,Apple Music 46,1546.02,Debit,Music,Credit Card
+TXN10133,2023-05-06,Cinema 15,835.57,Debit,Movies,UPI
+TXN10134,2023-06-27,Mortgage Payment 49,1394.86,Debit,Mortgage & Rent,UPI
+TXN10135,2023-05-10,Pub 24,56.64,Debit,Alcohol & Bars,Debit Card
+TXN10136,2023-06-01,Restaurant 71,904.73,Debit,Food & Dining,UPI
+TXN10137,2023-06-27,Vet Clinic 44,2477.78,Debit,Pets,Net Banking
+TXN10138,2023-01-01,Home Depot 20,167.83,Debit,Home & Garden,Net Banking
+TXN10139,2023-04-15,Bowling 14,450.96,Debit,Entertainment,UPI
+TXN10140,2023-03-24,Petco 98,929.13,Debit,Pets,Credit Card
+TXN10141,2023-05-26,Gardening Supplies 47,1798.77,Debit,Home & Garden,UPI
+TXN10142,2023-04-07,Amazon Retail 75,920.64,Debit,Shopping,Debit Card
+TXN10143,2023-02-22,IKEA 76,1379.98,Debit,Home & Garden,Credit Card
+TXN10144,2023-05-15,Mutual Fund Transfer 24,7363.21,Credit,Investment,Net Banking
+TXN10145,2023-04-21,Wine Shop 47,2240.04,Debit,Alcohol & Bars,UPI
+TXN10146,2023-04-07,Theme Park 19,400.66,Debit,Entertainment,Credit Card
+TXN10147,2023-01-05,Apartment Rent 97,2062.08,Debit,Mortgage & Rent,Debit Card
+TXN10148,2023-06-29,Amazon Retail 85,417.3,Debit,Shopping,Net Banking
+TXN10149,2023-06-22,Progressive 36,32953.28,Debit,Auto Insurance,Debit Card
+TXN10150,2023-03-10,Netflix 32,889.18,Debit,Movies,Net Banking
+TXN10151,2023-02-16,Vet Clinic 98,2284.04,Debit,Pets,Credit Card
+TXN10152,2023-04-21,Home Depot 46,2333.69,Debit,Home & Garden,Net Banking
+TXN10153,2023-03-13,Apartment Rent 60,967.37,Debit,Mortgage & Rent,Credit Card
+TXN10154,2023-01-29,Dog Food 55,2317.64,Debit,Pets,UPI
+TXN10155,2023-04-11,Petco 63,2101.85,Debit,Pets,Debit Card
+TXN10156,2023-02-24,Stock Broker 82,12234.23,Credit,Investment,Debit Card
+TXN10157,2023-02-22,City Clinic 44,1980.09,Debit,Medical,UPI
+TXN10158,2023-03-04,Cinema 26,1190.97,Debit,Movies,Credit Card
+TXN10159,2023-05-08,Netflix 34,2286.24,Debit,Movies,Net Banking
+TXN10160,2023-06-29,Restaurant 31,813.11,Debit,Food & Dining,Debit Card
+TXN10161,2023-06-03,Monthly Payroll 93,51447.62,Credit,Salary,UPI
+TXN10162,2023-04-15,Gas Utility 58,2158.55,Debit,Utilities,UPI
+TXN10163,2023-03-12,Bar 65,1023.43,Debit,Alcohol & Bars,Debit Card
+TXN10164,2023-03-03,Gas Utility 10,1206.56,Debit,Utilities,Credit Card
+TXN10165,2023-03-19,Mutual Fund Transfer 47,9612.49,Credit,Investment,Credit Card
+TXN10166,2023-06-28,Amazon Web Services 41,2161.37,Debit,Electronics & Software,Debit Card
+TXN10167,2023-01-10,Apartment Rent 64,1340.12,Debit,Mortgage & Rent,Debit Card
+TXN10168,2023-02-01,Direct Deposit Salary 66,65689.56,Credit,Salary,UPI
+TXN10169,2023-03-08,Gardening Supplies 17,2009.79,Debit,Home & Garden,Debit Card
+TXN10170,2023-06-11,Cafe 25,1819.55,Debit,Coffee Shops,Debit Card
+TXN10171,2023-06-14,Dog Food 16,2246.02,Debit,Pets,Credit Card
+TXN10172,2023-06-10,Stock Broker 38,3332.76,Credit,Investment,Net Banking
+TXN10173,2023-03-23,State Farm 11,1580.67,Debit,Auto Insurance,Credit Card
+TXN10174,2023-04-29,Apple Music 18,895.72,Debit,Music,Credit Card
+TXN10175,2023-02-22,Apple Music 90,2437.64,Debit,Music,Net Banking
+TXN10176,2023-06-07,Vet Clinic 90,496.16,Debit,Pets,Debit Card
+TXN10177,2023-01-14,Dental Care 31,1602.02,Debit,Medical,UPI
+TXN10178,2023-01-04,Salon 94,1723.8,Debit,Personal Care,Credit Card
+TXN10179,2023-02-11,Apple Store 85,214.58,Debit,Electronics & Software,UPI
+TXN10180,2023-03-28,Apartment Rent 49,696.03,Debit,Mortgage & Rent,Credit Card
+TXN10181,2023-04-08,Apple Music 26,1260.97,Debit,Music,UPI
+TXN10182,2023-06-03,Dog Food 60,457.39,Debit,Pets,UPI
+TXN10183,2023-02-05,Stock Broker 49,5661.63,Credit,Investment,Debit Card
+TXN10184,2023-01-11,Amazon Web Services 64,777.95,Debit,Electronics & Software,Credit Card
+TXN10185,2023-04-21,Concert Ticket 92,711.28,Debit,Entertainment,Net Banking
+TXN10186,2023-03-22,Salon 82,1577.16,Debit,Personal Care,UPI
+TXN10187,2023-02-09,Water Department 48,1777.07,Debit,Utilities,UPI
+TXN10188,2023-02-04,Blue Bottle 21,55.73,Debit,Coffee Shops,Credit Card
+TXN10189,2023-01-19,Bowling 83,2297.42,Debit,Entertainment,UPI
+TXN10190,2023-02-26,Gas Utility 30,1377.66,Debit,Utilities,Net Banking
+TXN10191,2023-03-22,Bowling 98,2130.53,Debit,Entertainment,Credit Card
+TXN10192,2023-01-12,Zara 41,176.41,Debit,Shopping,Debit Card
+TXN10193,2023-01-10,Hulu 16,492.41,Debit,Television,Credit Card
+TXN10194,2023-01-14,Mall 68,778.51,Debit,Shopping,Net Banking
+TXN10195,2023-03-23,Whole Foods 23,1329.96,Debit,Groceries,UPI
+TXN10196,2023-06-08,Blue Bottle 52,1228.6,Debit,Coffee Shops,UPI
+TXN10197,2023-06-17,Apple Music 95,2019.74,Debit,Music,UPI
+TXN10198,2023-06-02,Salon 75,2220.65,Debit,Personal Care,Net Banking
+TXN10199,2023-02-24,Blue Bottle 22,102.11,Debit,Coffee Shops,UPI
+TXN10200,2023-01-18,Starbucks 71,73.24,Debit,Coffee Shops,Credit Card
+TXN10201,2023-01-16,Spotify 93,1932.27,Debit,Music,Debit Card
+TXN10202,2023-05-13,Brewery 39,320.66,Debit,Alcohol & Bars,Net Banking
+TXN10203,2023-03-09,Monthly Payroll 74,21352.54,Credit,Salary,Net Banking
+TXN10204,2023-03-14,Mall 46,1715.14,Debit,Shopping,Debit Card
+TXN10205,2023-03-02,Concert Ticket 97,1073.07,Debit,Entertainment,Credit Card
+TXN10206,2023-01-11,Spa 29,1871.21,Debit,Personal Care,Net Banking
+TXN10207,2023-04-03,Mutual Fund Transfer 66,10741.08,Credit,Investment,Debit Card
+TXN10208,2023-06-18,Electric Bill 63,2074.2,Debit,Utilities,UPI
+TXN10209,2023-02-16,Electric Bill 44,1513.32,Debit,Utilities,UPI
+TXN10210,2023-06-27,Direct Deposit Salary 41,53721.44,Credit,Salary,Debit Card
+TXN10211,2023-01-13,H&M 20,2242.56,Debit,Shopping,Credit Card
+TXN10212,2023-04-15,Blue Bottle 85,1217.86,Debit,Coffee Shops,UPI
+TXN10213,2023-06-19,Dental Care 97,2332.39,Debit,Medical,Debit Card
+TXN10214,2023-05-04,Mall 27,35871.43,Debit,Shopping,Credit Card
+TXN10215,2023-02-06,Hulu 49,236.52,Debit,Television,Credit Card
+TXN10216,2023-02-14,Mutual Fund Transfer 49,16668.94,Credit,Investment,Net Banking
+TXN10217,2023-04-01,Spa 49,2202.64,Debit,Personal Care,Net Banking
+TXN10218,2023-04-02,Pub 54,442.98,Debit,Alcohol & Bars,Debit Card
+TXN10219,2023-03-30,Mortgage Payment 14,1762.53,Debit,Mortgage & Rent,Debit Card
+TXN10220,2023-02-14,Mutual Fund Transfer 41,17702.36,Credit,Investment,Credit Card
+TXN10221,2023-04-17,Target 21,2054.02,Debit,Groceries,UPI
+TXN10222,2023-02-08,Geico 26,1561.47,Debit,Auto Insurance,UPI
+TXN10223,2023-04-14,State Farm 79,1372.96,Debit,Auto Insurance,Net Banking
+TXN10224,2023-06-07,Whole Foods 69,2409.33,Debit,Groceries,Net Banking
+TXN10225,2023-03-20,Theme Park 73,2346.21,Debit,Entertainment,Net Banking
+TXN10226,2023-01-17,Spotify 91,1476.32,Debit,Music,Credit Card
+TXN10227,2023-02-19,Dog Food 61,2423.75,Debit,Pets,Debit Card
+TXN10228,2023-05-05,Apple Music 88,15663.71,Debit,Music,Debit Card
+TXN10229,2023-06-09,Stock Broker 55,5797.67,Credit,Investment,Credit Card
+TXN10230,2023-01-29,Amazon Web Services 38,1155.9,Debit,Electronics & Software,Debit Card
+TXN10231,2023-06-06,Netflix 31,251.83,Debit,Movies,Net Banking
+TXN10232,2023-01-27,Starbucks 56,420.09,Debit,Coffee Shops,UPI
+TXN10233,2023-04-11,Pizza 67,1133.63,Debit,Food & Dining,UPI
+TXN10234,2023-05-04,Diner 34,572.11,Debit,Food & Dining,UPI
+TXN10235,2023-01-24,Spotify 69,1205.25,Debit,Music,Net Banking
+TXN10236,2023-06-23,Gas Utility 59,426.46,Debit,Utilities,Credit Card
+TXN10237,2023-05-11,Spotify 55,2306.08,Debit,Music,Net Banking
+TXN10238,2023-01-15,Petco 57,1537.9,Debit,Pets,Credit Card
+TXN10239,2023-03-04,Geico 81,810.39,Debit,Auto Insurance,UPI
+TXN10240,2023-01-21,Direct Deposit Salary 47,52631.96,Credit,Salary,Credit Card
+TXN10241,2023-02-01,Netflix 17,2157.3,Debit,Movies,UPI
+TXN10242,2023-01-11,Stock Broker 55,2993.67,Credit,Investment,Net Banking
+TXN10243,2023-06-09,Mall 83,1564.48,Debit,Shopping,UPI
+TXN10244,2023-06-17,Direct Deposit Salary 42,27852.29,Credit,Salary,UPI
+TXN10245,2023-06-07,Bar 47,926.61,Debit,Alcohol & Bars,Credit Card
+TXN10246,2023-04-13,Vet Clinic 53,2062.53,Debit,Pets,Debit Card
+TXN10247,2023-02-18,IKEA 15,1780.87,Debit,Home & Garden,UPI
+TXN10248,2023-03-14,Supermarket 81,782.15,Debit,Groceries,Net Banking
+TXN10249,2023-06-27,Mall 13,246.28,Debit,Shopping,Net Banking
+TXN10250,2023-05-14,Cafe 91,451.8,Debit,Coffee Shops,Debit Card
+TXN10251,2023-01-12,Apple Music 64,2185.87,Debit,Music,Debit Card
+TXN10252,2023-04-10,Spa 60,1984.76,Debit,Personal Care,Net Banking
+TXN10253,2023-02-13,Monthly Payroll 46,6460.28,Credit,Salary,Credit Card
+TXN10254,2023-04-06,Dental Care 70,249.74,Debit,Medical,Debit Card
+TXN10255,2023-04-03,Zara 40,1183.43,Debit,Shopping,UPI
+TXN10256,2023-01-24,Theme Park 60,959.04,Debit,Entertainment,UPI
+TXN10257,2023-04-06,City Clinic 43,1826.88,Debit,Medical,Debit Card
+TXN10258,2023-06-13,McDonalds 21,2480.73,Debit,Food & Dining,Credit Card
+TXN10259,2023-05-11,Barber Shop 35,2098.2,Debit,Personal Care,Debit Card
+TXN10260,2023-01-08,Software Subscription 87,490.22,Debit,Electronics & Software,Credit Card
+TXN10261,2023-01-02,Theme Park 69,1256.08,Debit,Entertainment,Credit Card
+TXN10262,2023-05-05,Mall 79,1469.57,Debit,Shopping,Credit Card
+TXN10263,2023-05-25,Geico 85,72.12,Debit,Auto Insurance,Net Banking
+TXN10264,2023-06-13,Salon 23,624.95,Debit,Personal Care,Debit Card
+TXN10265,2023-03-21,Apartment Rent 14,1690.01,Debit,Mortgage & Rent,UPI
+TXN10266,2023-01-20,IKEA 37,1781.6,Debit,Home & Garden,Net Banking
+TXN10267,2023-05-01,AMC Theatre 53,1676.32,Debit,Movies,UPI
+TXN10268,2023-02-25,H&M 87,554.31,Debit,Shopping,Net Banking
+TXN10269,2023-05-10,Pharmacy 44,2344.68,Debit,Medical,UPI
+TXN10270,2023-02-28,Theme Park 62,1482.44,Debit,Entertainment,Net Banking
+TXN10271,2023-02-12,State Farm 65,2434.09,Debit,Auto Insurance,Debit Card
+TXN10272,2023-06-20,Direct Deposit Salary 32,28985.74,Credit,Salary,Net Banking
+TXN10273,2023-05-08,Spa 94,2352.56,Debit,Personal Care,Net Banking
+TXN10274,2023-05-09,Gardening Supplies 56,624.68,Debit,Home & Garden,Credit Card
+TXN10275,2023-02-03,Brewery 91,2364.3,Debit,Alcohol & Bars,Credit Card
+TXN10276,2023-05-25,Gardening Supplies 98,1932.87,Debit,Home & Garden,Net Banking
+TXN10277,2023-02-15,Software Subscription 62,578.4,Debit,Electronics & Software,Credit Card
+TXN10278,2023-02-17,Theme Park 73,904.01,Debit,Entertainment,Credit Card
+TXN10279,2023-03-04,Pharmacy 86,2483.68,Debit,Medical,UPI
+TXN10280,2023-06-08,City Clinic 13,1643.75,Debit,Medical,Credit Card
+TXN10281,2023-04-12,Mutual Fund Transfer 32,16349.07,Credit,Investment,UPI
+TXN10282,2023-03-24,Salon 98,344.51,Debit,Personal Care,Debit Card
+TXN10283,2023-05-23,Pub 69,1020.62,Debit,Alcohol & Bars,Debit Card
+TXN10284,2023-04-03,Wine Shop 20,964.47,Debit,Alcohol & Bars,Credit Card
+TXN10285,2023-04-09,IKEA 12,1567.75,Debit,Home & Garden,UPI
+TXN10286,2023-03-26,Home Depot 35,1224.0,Debit,Home & Garden,UPI
+TXN10287,2023-06-02,Spotify 24,1340.23,Debit,Music,Net Banking
+TXN10288,2023-02-12,HBO Max 30,1879.85,Debit,Television,Debit Card
+TXN10289,2023-05-31,Cinema 45,34424.24,Debit,Movies,UPI
+TXN10290,2023-02-20,Amazon Retail 87,1224.0,Debit,Shopping,Credit Card
+TXN10291,2023-05-05,Amazon Web Services 37,747.94,Debit,Electronics & Software,UPI
+TXN10292,2023-02-04,IKEA 58,1545.32,Debit,Home & Garden,Credit Card
+TXN10293,2023-03-18,Amazon Web Services 83,1330.08,Debit,Electronics & Software,Debit Card
+TXN10294,2023-02-08,Barber Shop 70,773.43,Debit,Personal Care,Credit Card
+TXN10295,2023-02-11,BestBuy 53,263.25,Debit,Electronics & Software,UPI
+TXN10296,2023-04-30,Spa 30,2380.94,Debit,Personal Care,Credit Card
+TXN10297,2023-05-17,Pharmacy 51,478.19,Debit,Medical,UPI
+TXN10298,2023-03-13,Cable Bill 28,676.33,Debit,Television,Net Banking
+TXN10299,2023-04-10,Supermarket 64,284.06,Debit,Groceries,Credit Card
+TXN10300,2023-03-10,H&M 30,2179.69,Debit,Shopping,Debit Card
